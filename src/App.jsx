@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import AccountCard from "./components/Accountcard";
+import AccountCard from "./components/Account";
 import Section from "./components/Section";
 import SmallStat from "./components/SmallStat";
 import Transaction from "./components/Transaction";
